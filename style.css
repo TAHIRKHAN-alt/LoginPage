@@ -73,6 +73,13 @@
         accent-color: #fff;
         margin-right: 3px;
         margin-top: 5px;
+         
+       
+    }
+
+
+    .remember-forget label input:hover{ 
+        cursor: pointer;
     }
 
     .remember-forget a{ 
@@ -81,6 +88,7 @@
         margin-top: 5px;
     
     }
+
     
     .remember-forget a:hover{ 
         text-decoration: underline;
